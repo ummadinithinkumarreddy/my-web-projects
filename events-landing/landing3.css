@@ -59,3 +59,23 @@ h4
     border: 5px solid ;
 }
 
+
+/* Menu can wrap to a new line */
+#num { flex-wrap: wrap; gap: 10px; }
+#num1 { display: flex; flex-wrap: wrap; justify-content: center; }
+#num2 { white-space: nowrap; }
+
+/* Phones */
+@media (max-width: 700px) {
+    #num { flex-direction: column; }
+    #num h1 { padding: 5px; }
+    #num3 { box-sizing: border-box; height: auto; min-height: 80vh; }
+    .num4 { height: auto; min-height: 70vh; }
+    .num4 h1 { font-size: 1.6rem; }
+}
+
+@media (max-width: 700px) {
+    #num1 a { padding: 8px 6px; }
+    /* darker photo so the text is easy to read */
+    #num3 { background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("photos/conference.jpg"); }
+}
