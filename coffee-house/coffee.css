@@ -1,0 +1,120 @@
+*
+{
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    background-color: wheat;
+}
+
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+    border: 2px solid rgb(170, 51, 51);
+}
+
+header {
+    background-color: wheat;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: rgb(176, 52, 52);
+    font-family: Georgia, serif;
+}
+
+
+.content {
+    display: flex;
+}
+
+.content > nav {
+    width: 20%;
+    background-color:rgb(241, 241, 194);
+    padding: 25px;
+}
+
+
+nav a {
+    display: block;
+    margin-bottom: 15px;
+    color: rgb(136, 44, 44);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+nav a ~ a {
+    margin-top: 5px;
+}
+
+
+nav a:hover {
+    color: rgb(214, 112, 112);
+    text-decoration: none;
+}
+
+
+main {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    min-height: 450px;
+}
+
+main h2 {
+    color: black;
+    margin-top: 0;
+}
+
+main p {
+    line-height: 1.5;
+}
+
+
+form {
+    width: 500px;
+}
+
+form label {
+    display: inline-block;
+    width: 130px;
+    margin-bottom: 18px;
+    font-weight: bold;
+}
+
+
+label + input {
+    width: 150px;
+    height: 28px;
+    margin-bottom: 18px;
+}
+
+
+label + textarea {
+    width: 150px;
+    height: 80px;
+    vertical-align: top;
+}
+
+button {
+    display: block;
+    margin-left: 130px;
+    margin-top: 15px;
+    padding: 7px 15px;
+    cursor: pointer;
+}
+
+
+footer {
+    text-align: center;
+    background-color: wheat;
+    padding: 20px;
+    color:rgb(33, 32, 32);
+    font-size: 12px;
+}

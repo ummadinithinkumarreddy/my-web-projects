@@ -1,0 +1,61 @@
+*
+{
+    margin: 0px;
+}
+#num
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: blueviolet;
+    padding: 10px;
+    
+}
+a,#num5
+{
+    text-decoration: none;
+    color:white;
+    padding: 10px;
+
+}
+#num3
+{
+    background-image:url("photos/conference.jpg") ;
+    background-color: #333;
+    height:82vh;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+#num2
+{
+    background-color: blue;
+    padding: 10px;
+    
+}
+.num4
+{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height:82vh;
+}
+button
+{
+    border: 10px;
+    background-color: palevioletred;
+    padding: 10px;
+
+}
+h1,p,button
+{
+    padding: 20px;
+}
+h4
+{
+    border: 5px solid ;
+}
+
