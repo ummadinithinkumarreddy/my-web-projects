@@ -79,3 +79,6 @@ h4
     /* darker photo so the text is easy to read */
     #num3 { background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("photos/conference.jpg"); }
 }
+@media (max-width: 700px) {
+    #num1 a { padding: 8px 4px; font-size: 14px; }
+}
